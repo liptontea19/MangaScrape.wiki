@@ -16,6 +16,6 @@ Functions similarly to `$mangalist` but allows the user to select a manga series
 
 ## Adding Manga Commands
 `$addmanga`:
-Adds a manga to the list by asking the user to fill in 4 required pieces of information: title, source name, chapter read & page link. This command supports adding manga from any site.
+Adds a manga to the list by asking the user to fill in 4 required pieces of information: title, source name, chapter read & page link. This command supports adding manga from any site.  
 `$search [link]`:    
-Uses the **link** to navigate to the web page and then scrape and display information to the user. The user is then given the option to add the manga to their list and specify the chapter read.     
+Uses the **link** to navigate to the web page and then scrape and display information to the user. The user is then given the option to add the manga to their list and specify the chapter read. Currently supports: CatManga.    
