@@ -1,5 +1,5 @@
 Welcome to the MangaScrape wiki!
-
+![The MangaScrape Discord Bot responding to a command](https://ibb.co/KrdF9X6)
 ## MangaScrape's Objectives:
 - Provide a convenient tool that allows manga readers to check for and receive the latest updates to manga series all in one place - [Discord](https://en.wikipedia.org/wiki/Discord_(software)).
 - Have an easily readable and maintainable reading list that is directly accessible from the Discord chat, anywhere and anytime.
