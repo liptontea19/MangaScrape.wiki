@@ -1,4 +1,3 @@
-# Bot Commands
 Commands are issued in the direct message channel with MangaScrape Bot (MS Bot) and are handled asynchronously. Commands are prefixed with a **$** symbol and are either called by themselves without requiring external information, in the case of `$mangalist` and `$updates`, or called with a variable such as a link, `$search  http://...`, variables and their expected values will be stated in box brackets. Most commands involve user interaction such as message responses and **message reactions**.
 
 ## User Interactions
@@ -9,4 +8,14 @@ Code-side, interactions are handled using the [`discord.wait_for()`](https://dis
 ## Mangalist Commands
 `$mangalist`:  
 Brings up the user's manga reading list stored on the database and display a set number of titles at a time. 
-Lists that contain more than 10 titles are divided into pages of 10 titles each, with the bot displaying 1 page at a time. Arrow forward, "▶️", and arrow backward, "◀️", emoji reactions located at the bottom of the list are used to navigate between pages. The system waits for either emoji's reaction for the next 15 seconds, after which, the `wait_for()` event ends.            
+Lists that contain more than 10 titles are divided into pages of 10 titles each, with the bot displaying 1 page at a time. Arrow forward, "▶️", and arrow backward, "◀️", emoji reactions located at the bottom of the list are used to navigate between pages. The system waits for either emoji's reaction for the next 15 seconds, after which, the `wait_for()` event ends.  
+`$editlist`:
+Functions similarly to `$mangalist` but allows the user to modify the contents of a manga series in the list. 
+`$delmanga`:
+Functions similarly to `$mangalist` but allows the user to select a manga series to remove from the list.
+
+## Adding Manga Commands
+`$addmanga`:
+Adds a manga to the list by asking the user to fill in 4 required pieces of information: title, source name, chapter read & page link. This command supports adding manga from any site.
+`$search [link]`:    
+Uses the **link** to navigate to the web page and then scrape and display information to the user. The user is then given the option to add the manga to their list and specify the chapter read.     
