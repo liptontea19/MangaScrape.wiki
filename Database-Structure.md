@@ -1,0 +1,7 @@
+MangaScrape's database is a NoSQL type cloud database that follows a nest tree structure with Key-Value pairs that stores the user's mangalist.  
+![A User's Mangalist in the Database's Nested Structure](https://github.com/liptontea19/MangaScrape/blob/master/WebScraper%20Documentation/db_nested_structure.png?raw=true)  
+## Structure  
+MongoDB's storage structure goes like this: Cluster > Database > Collections > Documents. Clusters are a set of databases, Databases can contain multiple Collections. Collections focus on a specific topic and contain multiple Documents, just like a Table in an SQL type database. Documents are just like  the singular rows of a table and have a unique **id** value assigned to them. The **id** value used is the user's discord ID.
+## Mangalist  
+Mangalists are stored in a document in the database's UserData collection and are arrays of nested **Dict** type objects. Each object contains 4 variables and are pieces of information on a manga series.  
+**title** is the manga's title, **source** is the name of the manga website, **chapter_read** is the name of the chapter that the user has read up to and **link** is the link to manga's webpage that the scraper will scrape information from.  
