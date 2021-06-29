@@ -9,13 +9,20 @@ Code-side, interactions are handled using the [`discord.wait_for()`](https://dis
 `$mangalist`:  
 Brings up the user's manga reading list stored on the database and display a set number of titles at a time. 
 Lists that contain more than 10 titles are divided into pages of 10 titles each, with the bot displaying 1 page at a time. Arrow forward, "▶️", and arrow backward, "◀️", emoji reactions located at the bottom of the list are used to navigate between pages. The system waits for either emoji's reaction for the next 15 seconds, after which, the `wait_for()` event ends.  
-`$editlist`:
-Functions similarly to `$mangalist` but allows the user to modify the contents of a manga series in the list. 
-`$delmanga`:
+
+`$editlist`:  
+Functions similarly to `$mangalist` but allows the user to modify the contents of a manga series in the list.   
+
+`$delmanga`:  
 Functions similarly to `$mangalist` but allows the user to select a manga series to remove from the list.
 
 ## Adding Manga Commands
-`$addmanga`:
+`$addmanga`:  
 Adds a manga to the list by asking the user to fill in 4 required pieces of information: title, source name, chapter read & page link. This command supports adding manga from any site.  
+
 `$search [link]`:    
-Uses the **link** to navigate to the web page and then scrape and display information to the user. The user is then given the option to add the manga to their list and specify the chapter read. Currently supports: CatManga.    
+Uses the **link** to navigate to the web page and then scrape and display information to the user. The user is then given the option to add the manga to their list and specify the chapter read.  
+Currently supports: CatManga.  
+## Chapter Update Command
+`$updates`:  
+Refers to the user's mangalist stored on the database and navigates to the manga's website to check for any new chapters. When a new chapter is found, the bot will message the user the new chapter's name and link and add a "✅" reaction to the bottom of the message. Clicking the ✅ reaction will mark it as read and update the manga title's **chapter_read** value to the newest chapter.       
