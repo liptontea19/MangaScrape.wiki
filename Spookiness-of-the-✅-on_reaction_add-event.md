@@ -22,7 +22,7 @@ This is how the message actually appears to the system:
 `"**Yakuza Reincarnation**\n1 update since your last read chapter, Chapter 22.\nChapter 23:..."`   
 and is where **.split()** comes in handy. 
 ### Getting the Title 
-Notice how **Yakuza Reincarnation** is surrounded by a double asterisk prefix and as we saw earlier, **.split()** converts the string input into a list output with the different parts and that specifying a separator changes how the method splits the sentence into parts. With this information, we use `message.split("**")`
+Notice how **Yakuza Reincarnation** is surrounded by a double asterisk prefix, **, and as we saw earlier, **.split()** converts the string input into a list output with the different parts and that specifying a separator changes how the method splits the sentence into parts. Since we only want what is between the 1st and 2nd **'s, we can use ** as the separator. With this information, we use `message.split("**")`
 to get us a list output that looks like this ["", "Yakuza Reincarnation", "1 update since..."]. 
 We then place the 2nd element of the list into the variable **title**.
 ### Getting the Latest Chapter
