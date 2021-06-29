@@ -7,7 +7,7 @@ Code-side, interactions are handled using the [`discord.wait_for()`](https://dis
 
 ## Mangalist Commands
 `$mangalist`:  
-Brings up the user's manga reading list stored on the database and display a set number of titles at a time. 
+Brings up the user's manga reading list stored on the database and display a set number of titles at a time in alphabetical order. 
 Lists that contain more than 10 titles are divided into pages of 10 titles each, with the bot displaying 1 page at a time. Arrow forward, "▶️", and arrow backward, "◀️", emoji reactions located at the bottom of the list are used to navigate between pages. The system waits for either emoji's reaction for the next 15 seconds, after which, the `wait_for()` event ends.  
 
 `$editlist`:  
@@ -25,4 +25,4 @@ Uses the **link** to navigate to the web page and then scrape and display inform
 Currently supports: CatManga.  
 ## Chapter Update Command
 `$updates`:  
-Refers to the user's mangalist stored on the database and navigates to the manga's website to check for any new chapters. When a new chapter is found, the bot will message the user the new chapter's name and link and add a "✅" reaction to the bottom of the message. Clicking the ✅ reaction will mark it as read and update the manga title's **chapter_read** value to the newest chapter.       
+Refers to the user's mangalist stored on the database and navigates to the manga's website to check for any new chapters. When a new chapter is found, the bot will message the user the new chapter's name and link and add a "✅" reaction to the bottom of the message. Clicking the ✅ reaction will mark it as read and update the manga title's [**chapter_read**](https://github.com/liptontea19/MangaScrape/wiki/Database-Structure#mangalist) value to the newest chapter.       
