@@ -11,8 +11,11 @@ MangaScrape is a [web-scraping](https://en.wikipedia.org/wiki/Web_scraping) bot 
 ### Mangalist
 The **Mangalist** stores 4 pieces of information on each manga series in the list: the manga title, the manga website's name, the user's chapter progress and a link to the web page. This information is used for scraping for new chapter updates without an API. Manga information can be added, modified and deleted from the list through the use of bot commands.     
 
-### Web-Scraping
-Information stored on the Mangalist is used to scrape websites for any chapters that have been released later than the user's current chapter or details on a manga series such as the author's name or the total number of chapters. The scraped information is then displayed to the user or stored on a database.
+### Search Command
+Providing a link to a supported manga site's webpage will instruct the bot to find information from the page such as the author's name or the total number of chapters. The scraped information is then displayed to the user as a message from the bot.
+
+### Update Notifier
+Information stored on the Mangalist is used to check web pages for any new updates to manga that the user follows and notifies them if so with a direct link to read the found chapter. 
 
 ## Infrastructure
 MangaScrape's frontend is a Python Discord Bot that handles user commands and displaying of information, 
