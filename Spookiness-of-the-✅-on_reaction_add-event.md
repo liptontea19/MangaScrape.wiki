@@ -1,9 +1,11 @@
-`async def on_reaction_add(reaction, user):`   
-`   if str(reaction.emoji) == "✅":`  
-`      title = message.split("**")[1]`  
-`      latest_chapter = message.split("\n")`  
-`      latest_chapter = latest_chapter[number_of_chapters].split(":")`  
-`      latest_chapter = latest_chapter[0]`  
+    async def on_reaction_add(reaction, user):   
+        if str(reaction.emoji) == "✅":  
+            message = reaction.message.content
+            n_count = message.count('\n')
+            title = message.split("**")[1]  
+            latest_chapter = message.split("\n")  
+            latest_chapter = latest_chapter[number_of_chapters].split(":")  
+            latest_chapter = latest_chapter[0]  
 The way that these specific lines of code work to get the **latest_chapter** value is really freaky as they are entirely dependent on the message's formatting instead of any less unstable results.
 
 ## Basics of split()
@@ -26,3 +28,8 @@ Notice how **Yakuza Reincarnation** is surrounded by a double asterisk prefix, *
 to get us a list output that looks like this ["", "Yakuza Reincarnation", "\n1 update since..."]. 
 We then place the 2nd element of the list into the variable **title**.
 ### Getting the Latest Chapter
+1. For this task, we will use "\n" as the .split separator, `latest_chapter = message.split("\n")` which will place the list, ["**Yakuza Reincarnation", "1 update since your last read chapter, Chapter 22.", "Chapter 23:..."], into **latest_chapter**. 
+2. We then use the variable **n_count**, which tracks the number of \n's used in the message (2), as the index number of the list, `latest_chapter[n_count]`, giving us the third element of **latest_chapter's** list: "Chapter 23:...". 
+3. We now remove everything that comes after "Chapter 23" by using `.split(":")` to split the text "Chapter 23:..." and rewriting **latest_chapter** with the list ["Chapter 23", "..."]. This allows us to get "Chapter 23" by calling the first element of the list using `latest_chapter[0]` and then finally plugging that value in **latest_chapter**, turning it into a string type.  
+`print(latest_chapter)`  
+Output: Chapter 23
