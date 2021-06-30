@@ -1,7 +1,7 @@
 # MangaScrape
 MangaScrape is a [web-scraping](https://en.wikipedia.org/wiki/Web_scraping) bot that searches [manga](https://en.wikipedia.org/wiki/Manga) websites for information on manga and updates on series that a user has on their reading list. 
 
-![The MangaScrape Discord Bot responding to a command](https://i.ibb.co/sVnyF2j/search-function.png)
+![The MangaScrape Discord Bot responding to a command](https://raw.githubusercontent.com/liptontea19/MangaScrape/master/WebScraper%20Documentation/search_function.png)
 ## Project Objectives
 - Provide a convenient tool that allows manga readers to check for and receive the latest updates to manga series that exist on different websites all in one place - [Discord](https://en.wikipedia.org/wiki/Discord_(software)).
 - Have an easily readable and maintainable reading list of manga that is directly accessible from the Discord chat, anywhere and anytime.
