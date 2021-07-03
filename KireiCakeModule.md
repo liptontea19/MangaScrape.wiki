@@ -5,7 +5,7 @@ Calling module-specific features requires the usage of the module name in front 
 ## Input Variables
 _session_ refers to the [**aiohttp.ClientSession()**](https://docs.aiohttp.org/en/stable/client_advanced.html#client-session) object from the aiohttp python library.
 
-# Functions
+# Asynchronous Functions
 ## aio_chapter_search2(_session_, _series_title_, _chapter_str_, _url_)
 Scrapes the webpage of _link_ using the BeautifulSoup html parser to find any chapters on it that are above the selected chapter (_chapter_str's_ value) in the list order. Found chapters have their names, links and release dates appended to a set of lists. The 3 lists contain a maximum of 6 values each.
 
@@ -36,10 +36,7 @@ Chapter 07 | Link | 2020-12-29  5th
 Chapter 06 | Link | 2020-12-22  6th  
 Chapter 05 | Link | 2020-12-15  
 
-Returns a _Dict_type object containing the _chapters_, _chp_links_ and _release_date_ lists, 
-{
-
-}
+Returns a _Dict_type object to be used in tandem with the $updates bot command
 
 ## aio_manga_details(_session_, _link_)
 scrapes the webpage of _link_ and returns a _Dict_ type object with 'description', 'author', 'title' and 'chapters' fields that contain their respective values scraped from the page. 
