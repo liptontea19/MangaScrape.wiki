@@ -17,8 +17,8 @@ Chapter 6 | Link | 12-01-2021   Details added to lists
 Chapter 5 | Link | 05-01-2021  
 
 Stores the values and information on Chapter 6 and 7 into the 3 lists.  
-chapters = ["Chapter 7", "Chapter 6"]
-chp_links = ["Link to Chapter 7", "Link to Chapter 6"]
+chapters = ["Chapter 7", "Chapter 6"]  
+chp_links = ["Link to Chapter 7", "Link to Chapter 6"]  
 release_date = ["19-01-2021", "12-01-2021"] 
 
 If there are more than 6 chapters found from the newest chapter at the top of the list to the point where _chapter_str_ is, the function will stop appending values to the list until it reaches the selected chapter. Once the selected chapter has been reached, the 3 values above the chapter overwrite the last 3 elements in each list. This results in the lists containing the 3 latest chapters and the 3 closest chapters to _chapter_str_ value.
