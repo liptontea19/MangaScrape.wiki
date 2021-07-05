@@ -7,11 +7,12 @@ Code-side, interactions are handled using the [`discord.wait_for()`](https://dis
 
 ## Mangalist Commands
 `$mangalist`:  
-Brings up the user's manga reading list stored on the database and display a set number of titles at a time in alphabetical order. 
-Lists that contain more than 10 titles are divided into pages of 10 titles each, with the bot displaying 1 page at a time. Arrow forward, "▶️", and arrow backward, "◀️", emoji reactions located at the bottom of the list are used to navigate between pages. The system waits for either emoji's reaction for the next 15 seconds, after which, the `wait_for()` event ends.  
+Brings up the user's manga reading list stored on the database and displays a set number of titles and information at a time in alphabetical order. 
+Lists that contain more than 10 titles are divided into pages of 10 titles each, with the bot displaying 1 page at a time. Arrow forward "▶️", arrow backward "◀️", and OK "🆗" emoji reactions located at the bottom of the list are used to navigate between pages and view extra information.   
+The system waits for any of the three emoji's reaction for the next 15 seconds, after which, the `wait_for('reaction_add)` event ends. The 🆗 emoji is used to start a `wait_for('message')` event for the user to input the number of the manga in the list to view extra information on it. Currently, the viewing of extra information follows a similar process to `$search` where the link to the manga is fed into the **.aio_manga_details** function to scrape for details from the manga's webpage and the information is outputted to the user as an Embed message. 
 
 `$editlist`:  
-Functions similarly to `$mangalist` but allows the user to modify the contents of a manga series in the list.   
+Functions similarly to `$mangalist` but allows the user to modify the details of a manga series stored on the list using the **update_one()** PyMongo function.   
 
 `$delmanga`:  
 Functions similarly to `$mangalist` but allows the user to select a manga series to remove from the list.
