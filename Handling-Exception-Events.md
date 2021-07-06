@@ -1,4 +1,4 @@
-With a program that involves user text inputs and connections to the web, there will eventually be a point in time where an unexpected value is fed into a function or a connection fails. The purpose of exception handling is to ensure the program will continue to run smoothly while informing the required parties that there is an issue at hand. The steps listed below are what I consider a must in every error event handle. 
+With a program that involves user text inputs and connections to the web, there will eventually be a point in time where an unexpected value is fed into a function or a connection fails. The purpose of exception handling is to ensure the program will continue to run smoothly while informing the required parties that there is an issue at hand. The steps listed below are what I consider a must in handling every exception event. 
 
 This article will focus on exception handling in Python, not error handling, there is a subtle difference between both which you can read more about [here](https://www.datacamp.com/community/tutorials/exception-handling-python).
 ## Code Example:  
