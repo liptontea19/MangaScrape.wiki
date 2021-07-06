@@ -1,4 +1,5 @@
-This article's information is outdated ever since the `on_reaction_add()` event for ✅ reaction used to handle normal text messages was removed in favor of the more stable `on_raw_reaction_add()` event used to handle embed messages. I am leaving this article up to remind myself that putting hours of work designing and writing a function will not always yield the best result and that there may always be better alternatives that I don't yet know. 
+This article's information is outdated ever since the `on_reaction_add()` event for ✅ reaction used to handle normal text messages was removed in favor of the more stable `on_raw_reaction_add()` event used to handle embed messages.   
+I am leaving this article up to remind myself that putting hours of work designing and writing a function will not always yield the best result and that there may always be better alternatives that I don't yet know. 
 
     async def on_reaction_add(reaction, user):   
         if str(reaction.emoji) == "✅":  
